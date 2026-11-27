@@ -1,0 +1,113 @@
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:#111;
+color:white;
+}
+
+/* Header */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 50px;
+background:#000;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:#e50914;
+}
+
+nav ul{
+list-style:none;
+display:flex;
+gap:25px;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+font-size:18px;
+}
+
+nav a:hover{
+color:#e50914;
+}
+
+
+/* Hero Banner */
+
+.hero{
+text-align:center;
+padding:120px 20px;
+background:url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba") center/cover;
+}
+
+.hero h1{
+font-size:50px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:20px;
+margin-bottom:30px;
+}
+
+.btn{
+background:#e50914;
+padding:12px 25px;
+color:white;
+text-decoration:none;
+border-radius:5px;
+font-size:18px;
+}
+
+.btn:hover{
+background:#b20710;
+}
+
+
+/* Movie Section */
+
+.movies{
+padding:40px;
+text-align:center;
+}
+
+.movies h2{
+margin-bottom:30px;
+}
+
+.movie-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.movie-card{
+background:#222;
+padding:10px;
+border-radius:8px;
+transition:0.3s;
+}
+
+.movie-card img{
+width:100%;
+border-radius:6px;
+}
+
+.movie-card:hover{
+transform:scale(1.05);
+}
+
+/* Footer */
+
+footer{
+text-align:center;
+padding:20px;
+background:#000;
+margin-top:40px;
+}
